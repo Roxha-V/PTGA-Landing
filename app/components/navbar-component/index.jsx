@@ -5,7 +5,6 @@ import React, { useRef } from "react";
 const navbarItems = [
   { id: "about-us-section", key: "Sobre PTGA" },
   { id: "services", key: "Servicios" },
-  { id: "clients", key: "Clientes" },
   { id: "contact", key: "Contacto" },
 ];
 

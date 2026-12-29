@@ -1,6 +1,6 @@
 "use client";
 
-import React from "react";
+import React, { useEffect, useState } from "react";
 
 const socialMediaObjets = [
   {
@@ -57,6 +57,13 @@ const socialMediaIcons = {
 };
 
 function Footer() {
+  // El valor inicial tiene que coincidir con el HTML generado; al cargar se actualiza al año actual
+  const [year, setYear] = useState(2026);
+
+  useEffect(() => {
+    setYear(new Date().getFullYear());
+  }, []);
+
   return (
     <section aria-label="Footer section">
       <footer
@@ -87,8 +94,8 @@ function Footer() {
                   })}
               </div>
             </div>
-            © 2024 - Producción Tecnológica, Gráfica y Audiovisual LTDA.
-            Desarollado con 🧉.
+            © {year} - Cooperativa PTGA.
+            Desarollado por Wannacode ©.
           </div>
         </div>
       </footer>

@@ -7,20 +7,35 @@ function HeroComponent() {
         <div
           className="hero min-h-[100dvh]"
           style={{ 
-            backgroundImage: "url(/img/bannerhero4.jpeg)",
+            backgroundImage: "url(/img/bannerhero6.jpg)",
             backgroundSize: "cover",
             backgroundPosition: "center",
             backgroundRepeat: "no-repeat"
           }}
         >
-          <div className="hero-overlay bg-opacity-60"></div>
+          <div
+            className="hero-overlay"
+            style={{ backgroundColor: "rgba(0,0,0,0.35)" }}
+          ></div>
 
-          <div className="hero-content text-neutral-content w-full flex justify-end items-start">
-            <div className="w-9/12 pt-10 sm:ml-auto sm:pr-8 min-[1040px]:w-auto min-[1040px]:mr-32 min-[1040px]:pr-0 min-[1040px]:ml-0">
-              <h1 className="box-content mb-5  ml-8 text-right text-4xl md:text-5xl lg:text-7xl font-bold whitespace-nowrap max-[480px]:whitespace-normal min-[1040px]:ml-0">
-              Cooperativa PTGA
-              </h1>
-            </div>
+          {/* El título va arriba en mobile y a la izquierda en desktop, para no tapar a la persona de la foto */}
+          <div
+            className="hero-content w-10/12 p-0 text-white"
+            style={{
+              alignSelf: "start",
+              maxWidth: "none",
+              paddingTop: "max(8rem, min(38dvh, 22vw))",
+            }}
+          >
+            <h1
+              className="w-full text-center lg:text-left font-bold drop-shadow-md"
+              style={{
+                fontSize: "clamp(2rem, 9vw, max(3.25rem, min(5.2vw, 8rem)))",
+                lineHeight: 1.1,
+              }}
+            >
+              Cooperativa <span className="lg:flex">PTGA</span>
+            </h1>
           </div>
         </div>
       </section>
